@@ -16,7 +16,21 @@ To write a Python program that accepts a string and removes the character at a s
 
 ## 💻 Program
 Add Code Here
+```
+string = input("Enter a string: ")
+index = int(input("Enter the index to remove: "))
 
+if 0 <= index < len(string):
+    result = string[:index] + string[index+1:]
+    print("String after removing character:", result)
+else:
+    print("Invalid index")
+```
 ## Output
-
+```
+Enter a string: Python
+Enter the index to remove: 2
+String after removing character: Pyhon
+```
 ## Result
+Thus, the Python program successfully removes the character at the specified index from the given string.
